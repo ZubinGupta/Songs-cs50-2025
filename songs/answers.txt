@@ -1,0 +1,5 @@
+If songs.db contains the top 100 songs of one listener from 2018, how would you characterize their audio aura?
+I would characterize their aura by assigning each song a particular mood, based on the tone of the lyrics and the music. I would then return the one that appears the most.
+
+Hypothesize about why the way you’ve calculated this aura might not be very representative of the listener. What better ways of calculating this aura would you propose?
+It would not be very representative because songs might have different meanings based on perspective, and how the user listens to it. A more comprehensive way would be to ask the user directly why they liked the song.
